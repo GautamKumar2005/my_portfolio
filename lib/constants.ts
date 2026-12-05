@@ -72,7 +72,7 @@ export const SOCIAL_PROFILES = [
     url: LINKS.codeforces,
     color: "from-blue-500 to-cyan-500",
     stats: "Algorithm Contests",
-    logo: "https://www.tle-eliminators.com/static/media/codeforces.ae4c993044d8dd8677e85589e8755578.svg",
+    logo: "/codeforces.svg",
   },
   {
     name: "GeeksforGeeks",
