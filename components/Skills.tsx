@@ -72,6 +72,8 @@ export const SkillIcon = ({ name }: { name: string }) => {
     case "Claude Code": return <FaRobot {...iconProps} className="w-4 h-4 text-orange-300" />;
     case "OpenAI APIs": return <TbBrandOpenai {...iconProps} className="w-4 h-4 text-emerald-400" />;
     case "Gemini APIs": return <FaBrain {...iconProps} className="w-4 h-4 text-blue-400" />;
+    case "LangChain": return <FaRobot {...iconProps} className="w-4 h-4 text-emerald-400" />;
+    case "LangGraph": return <FaProjectDiagram {...iconProps} className="w-4 h-4 text-purple-400" />;
     case "Operating Systems": return <FaServer {...iconProps} className="w-4 h-4 text-gray-400" />;
     case "DBMS": return <TbDatabase {...iconProps} className="w-4 h-4 text-blue-300" />;
     case "OOP": return <Code {...iconProps} className="w-4 h-4 text-cyan-400" />;

@@ -22,7 +22,7 @@ export const LINKS = {
 export const SKILLS = {
   languages: ["Python", "C++", "C", "TypeScript", "JavaScript (ES6+)", "SQL"],
   backend: ["FastAPI", "Flask", "Node.js", "Express.js", "REST APIs", "PostgreSQL", "MongoDB", "MySQL", "Supabase"],
-  aiml: ["PyTorch", "TensorFlow", "Keras", "Scikit-learn", "OpenCV", "YOLOv8", "NumPy", "Pandas"],
+  aiml: ["PyTorch", "TensorFlow", "Keras", "Scikit-learn", "LangChain", "LangGraph", "OpenCV", "YOLOv8", "NumPy", "Pandas"],
   deeplearning: [
     "Transformers",
     "CNNs",
